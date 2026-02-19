@@ -1,19 +1,5 @@
 ShopEZ: One-Stop Shop for Online Purchases 
-👩‍💻 Project by:
 
-J.Eesha – Frontend Design, Cart Functionality, Integration
-
-Shaik Arshiya Taj – Backend Development, API Design
-
-K.Keerthi – Database Design, Admin Module, Testing
-
-C.Anjali – Order Placement, Checkout Flow
-
-T.Yaswanth – UI Enhancements, Dashboard Charts, Testing
-
-🎓 Institution: SVCE College, Tirupati
-
-💼 Internship: SmartInternz – Full Stack Development using Java, Spring Boot, and MongoDB
 
 📌 Project Description ShopEZ is a full-stack e-commerce web application designed to offer users a seamless and efficient online shopping experience. It provides a complete shopping workflow — from browsing products to managing the cart and placing orders, along with admin-side functionality for managing inventory and analytics.
 
@@ -67,8 +53,6 @@ Tools: Maven, Postman, Git, VS Code
 
 🙏 Acknowledgements SmartInternz – Internship support
 
-SVCE College – Institutional guidance
-
 Spring Boot & MongoDB communities
 
 🔐 Notes MongoDB must be running before backend startup.
@@ -77,4 +61,4 @@ All API endpoints are tested with Postman.
 
 Ensure CORS is enabled if hosting frontend separately.
 
-✨ Built with ❤️ by J.Eesha, Shaik Arshiya Taj, K.Keerthi, C.Anjali, T.Yaswanth ✨
+
